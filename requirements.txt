@@ -1,0 +1,2 @@
+# Assignment 6615 uses only the Python Standard Library (Python 3.10+ recommended).
+# No third-party packages are required to run the application or test suite.

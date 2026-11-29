@@ -1,0 +1,42 @@
+==============================================================================
+         CLASS PERFORMANCE & ACADEMIC ANALYTICS REPORT (ASSIGNMENT 6615)
+==============================================================================
+Generated At       : 2026-11-29 08:16:14
+Total Students     : 15
+Class Average      : 77.00%   (Median: 81.00%)
+Average Attendance : 84.63%
+Pass / Non-Pass    : 13 Passed (86.7%) | 2 Fail/Detained
+Top Performer      : Priya Nair (STU1008) - 94.60% [A+]
+Lowest Performer   : Ethan Brooks (STU1007) - 44.40% [D]
+
+--- SUBJECT-WISE PERFORMANCE SUMMARY ---
+Subject                |   Avg% |   High |    Low |  Pass | Subject Topper
+------------------------------------------------------------------------------
+Mathematics            |  77.53 |   97.0 |   44.0 | 15/15 | Priya Nair (STU1008)
+Programming            |  78.73 |   95.0 |   52.0 | 15/15 | Aarav Sharma (STU1001)
+Data Structures        |  75.67 |   95.0 |   38.0 | 14/15 | Priya Nair (STU1008)
+Database Systems       |  78.47 |   96.0 |   47.0 | 15/15 | Priya Nair (STU1008)
+Operating Systems      |  74.60 |   91.0 |   41.0 | 15/15 | Priya Nair (STU1008)
+
+--- GRADE DISTRIBUTION ---
+  A+  :  3  ######
+  A   :  5  ##########
+  B+  :  2  ####
+  B   :  1  ##
+  C+  :  3  ######
+  C   :  0  
+  D   :  1  ##
+  F   :  0  
+
+--- DEPARTMENT SUMMARY ---
+Department                 | Students | Avg Score% |  Avg Att%
+--------------------------------------------------------------
+Computer Science           |        5 |      85.20 |     89.50
+Data Science               |        4 |      85.85 |     91.75
+Electronics                |        3 |      64.27 |     75.33
+Information Technology     |        3 |      64.27 |     76.33
+
+--- AT-RISK / ATTENTION REQUIRED STUDENTS ---
+  * STU1007 | Ethan Brooks       | Avg: 44.40% | Att:  64.0% | Status: Fail & Detained
+  * STU1005 | Noah Patel         | Avg: 61.40% | Att:  71.5% | Status: Detained (Low Attendance)
+==============================================================================

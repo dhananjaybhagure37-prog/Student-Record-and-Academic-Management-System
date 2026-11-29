@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "system_name": "Student Record and Academic Management System",
+    "assignment": "6615",
+    "academic_term": "Fall 2026",
+    "subjects": [
+      "Mathematics",
+      "Programming",
+      "Data Structures",
+      "Database Systems",
+      "Operating Systems"
+    ]
+  },
+  "students": [
+    {
+      "student_id": "STU1001",
+      "name": "Aarav Sharma",
+      "age": 20,
+      "department": "Computer Science",
+      "semester": 4,
+      "email": "aarav.sharma@university.edu",
+      "attendance": 94.0,
+      "enrolled_date": "2025-01-15",
+      "marks": {
+        "Mathematics": 91,
+        "Programming": 95,
+        "Data Structures": 89,
+        "Database Systems": 92,
+        "Operating Systems": 88
+      }
+    },
+    {
+      "student_id": "STU1002",
+      "name": "Maya Lin",
+      "age": 19,
+      "department": "Data Science",
+      "semester": 3,
+      "email": "maya.lin@university.edu",
+      "attendance": 96.5,
+      "enrolled_date": "2025-08-20",
+      "marks": {
+        "Mathematics": 94,
+        "Programming": 88,
+        "Data Structures": 90,
+        "Database Systems": 93,
+        "Operating Systems": 85
+      }
+    },
+    {
+      "student_id": "STU1003",
+      "name": "Liam O'Connor",
+      "age": 21,
+      "department": "Computer Science",
+      "semester": 5,
+      "email": "liam.oconnor@university.edu",
+      "attendance": 82.0,
+      "enrolled_date": "2024-09-01",
+      "marks": {
+        "Mathematics": 76,
+        "Programming": 84,
+        "Data Structures": 79,
+        "Database Systems": 81,
+        "Operating Systems": 74
+      }
+    },
+    {
+      "student_id": "STU1004",
+      "name": "Sofia Rodriguez",
+      "age": 20,
+      "department": "Information Technology",
+      "semester": 4,
+      "email": "sofia.rodriguez@university.edu",
+      "attendance": 89.0,
+      "enrolled_date": "2025-01-15",
+      "marks": {
+        "Mathematics": 82,
+        "Programming": 87,
+        "Data Structures": 84,
+        "Database Systems": 90,
+        "Operating Systems": 83
+      }
+    },
+    {
+      "student_id": "STU1005",
+      "name": "Noah Patel",
+      "age": 22,
+      "department": "Electronics",
+      "semester": 6,
+      "email": "noah.patel@university.edu",
+      "attendance": 71.5,
+      "enrolled_date": "2024-01-10",
+      "marks": {
+        "Mathematics": 65,
+        "Programming": 58,
+        "Data Structures": 61,
+        "Database Systems": 63,
+        "Operating Systems": 60
+      }
+    },
+    {
+      "student_id": "STU1006",
+      "name": "Zara Khan",
+      "age": 19,
+      "department": "Computer Science",
+      "semester": 2,
+      "email": "zara.khan@university.edu",
+      "attendance": 91.0,
+      "enrolled_date": "2026-01-12",
+      "marks": {
+        "Mathematics": 88,
+        "Programming": 92,
+        "Data Structures": 86,
+        "Database Systems": 84,
+        "Operating Systems": 89
+      }
+    },
+    {
+      "student_id": "STU1007",
+      "name": "Ethan Brooks",
+      "age": 21,
+      "department": "Information Technology",
+      "semester": 5,
+      "email": "ethan.brooks@university.edu",
+      "attendance": 64.0,
+      "enrolled_date": "2024-09-01",
+      "marks": {
+        "Mathematics": 44,
+        "Programming": 52,
+        "Data Structures": 38,
+        "Database Systems": 47,
+        "Operating Systems": 41
+      }
+    },
+    {
+      "student_id": "STU1008",
+      "name": "Priya Nair",
+      "age": 20,
+      "department": "Data Science",
+      "semester": 4,
+      "email": "priya.nair@university.edu",
+      "attendance": 98.0,
+      "enrolled_date": "2025-01-15",
+      "marks": {
+        "Mathematics": 97,
+        "Programming": 94,
+        "Data Structures": 95,
+        "Database Systems": 96,
+        "Operating Systems": 91
+      }
+    },
+    {
+      "student_id": "STU1009",
+      "name": "Lucas Weber",
+      "age": 21,
+      "department": "Electronics",
+      "semester": 5,
+      "email": "lucas.weber@university.edu",
+      "attendance": 79.5,
+      "enrolled_date": "2024-09-01",
+      "marks": {
+        "Mathematics": 74,
+        "Programming": 69,
+        "Data Structures": 71,
+        "Database Systems": 67,
+        "Operating Systems": 73
+      }
+    },
+    {
+      "student_id": "STU1010",
+      "name": "Amara Okafor",
+      "age": 19,
+      "department": "Computer Science",
+      "semester": 3,
+      "email": "amara.okafor@university.edu",
+      "attendance": 87.5,
+      "enrolled_date": "2025-08-20",
+      "marks": {
+        "Mathematics": 79,
+        "Programming": 86,
+        "Data Structures": 82,
+        "Database Systems": 80,
+        "Operating Systems": 78
+      }
+    },
+    {
+      "student_id": "STU1011",
+      "name": "Chloe Tremblay",
+      "age": 20,
+      "department": "Data Science",
+      "semester": 4,
+      "email": "chloe.tremblay@university.edu",
+      "attendance": 84.0,
+      "enrolled_date": "2025-01-15",
+      "marks": {
+        "Mathematics": 73,
+        "Programming": 77,
+        "Data Structures": 75,
+        "Database Systems": 81,
+        "Operating Systems": 72
+      }
+    },
+    {
+      "student_id": "STU1012",
+      "name": "Mateo Silva",
+      "age": 22,
+      "department": "Information Technology",
+      "semester": 6,
+      "email": "mateo.silva@university.edu",
+      "attendance": 76.0,
+      "enrolled_date": "2024-01-10",
+      "marks": {
+        "Mathematics": 59,
+        "Programming": 66,
+        "Data Structures": 62,
+        "Database Systems": 68,
+        "Operating Systems": 61
+      }
+    },
+    {
+      "student_id": "STU1013",
+      "name": "Hana Takahashi",
+      "age": 18,
+      "department": "Computer Science",
+      "semester": 1,
+      "email": "hana.takahashi@university.edu",
+      "attendance": 93.0,
+      "enrolled_date": "2026-08-25",
+      "marks": {
+        "Mathematics": 89,
+        "Programming": 90,
+        "Data Structures": 85,
+        "Database Systems": 87,
+        "Operating Systems": 86
+      }
+    },
+    {
+      "student_id": "STU1014",
+      "name": "Daniel Kim",
+      "age": 20,
+      "department": "Electronics",
+      "semester": 3,
+      "email": "daniel.kim@university.edu",
+      "attendance": 75.0,
+      "enrolled_date": "2025-08-20",
+      "marks": {
+        "Mathematics": 68,
+        "Programming": 62,
+        "Data Structures": 55,
+        "Database Systems": 60,
+        "Operating Systems": 58
+      }
+    },
+    {
+      "student_id": "STU1015",
+      "name": "Fatima Al-Mansoor",
+      "age": 21,
+      "department": "Data Science",
+      "semester": 5,
+      "email": "fatima.almansoor@university.edu",
+      "attendance": 88.5,
+      "enrolled_date": "2024-09-01",
+      "marks": {
+        "Mathematics": 84,
+        "Programming": 81,
+        "Data Structures": 83,
+        "Database Systems": 88,
+        "Operating Systems": 80
+      }
+    }
+  ]
+}
